@@ -56,7 +56,6 @@ public class TradeDataConsumer {
             return;
         }
 
-
         final FinnHubTrade.TradeData trade;
         try {
             //to simulate DLQ.
