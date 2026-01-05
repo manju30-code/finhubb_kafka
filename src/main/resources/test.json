@@ -1,0 +1,17 @@
+{
+  "currency": "USD",
+  "description": "ARTIVION INC",
+  "displaySymbol": "AORT",
+  "figi": "BBG000BMLVJ6",
+  "isin": null,
+  "mic": "XNYS",
+  "shareClassFIGI": "BBG001SB3CB0",
+  "symbol": "AORT",
+  "symbol2": "",
+  "type": "Common Stock"
+},
+{"currency": "USD", "description": "ORIENTAL CULTURE HOLDING LTD", "displaySymbol":"OCG", "figi": "BBG00QTZYB38", "isin": null,"mic": "XNAS", "shareClassFIGI": "BBG00QTZYBV7", "symbol":"OCG", "symbol2": "", "type": "Common Stock"},
+{"currency": "USD", "description": "WEG SA- SPN ADR", "displaySymbol":"WEGZY", "figi": "BBG0016Q18C1", "isin": null,"mic": "OOTC", "shareClassFIGI": "BBG001TCJVZ2", "symbol":"WEGZY", "symbol2": "", "type": "ADR"},
+{"currency": "USD", "description": "ALPHA GROWTH PLC", "displaySymbol":"ALPGF", "figi": "BBG00YB16Z15", "isin": null,"mic": "OOTC", "shareClassFIGI": "BBG00JKWDKD2", "symbol":"ALPGF", "symbol2": "", "type": "Common Stock"},
+{"currency": "USD", "description": "ISOMET CORP", "displaySymbol":"IOMT", "figi": "BBG000BM50X6", "isin": null,"mic": "OOTC", "shareClassFIGI": "BBG001S5SB82", "symbol":"IOMT", "symbol2": "", "type": "Common Stock"},
+{"currency": "USD", "description": "NORTHCLIFF RESOURCES LTD", "displaySymbol":"NCFFF", "figi": "BBG0036K84F9", "isin": null,"mic": "OOTC", "shareClassFIGI": "BBG001TCVRF9", "symbol":"NCFFF", "symbol2": "", "type": "Common Stock"}

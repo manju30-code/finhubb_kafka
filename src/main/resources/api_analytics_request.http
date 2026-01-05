@@ -1,0 +1,2 @@
+GET http://localhost:8080/api/v1/analytics?symbol=BINANCE:BTCUSDT
+Authorization: Bearer <JWT_PLACEHOLDER>
